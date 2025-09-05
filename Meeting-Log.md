@@ -13,6 +13,10 @@
 * Front-End: React.js and Next.js
 * Back-End: Firebase
 * Server Hosting: Vercel
+* Assignments
+> * Lucas: 2.1 & 3.1 & 4.1 & 4.4
+> * Moustapha: 2.4 & 4.2 & 4.3 & User Story Research
+> * Gunner: 3.2 & 3.3 & 3.4 & 5.X
 
 ## Date: time
 ### Topics Discussed:
