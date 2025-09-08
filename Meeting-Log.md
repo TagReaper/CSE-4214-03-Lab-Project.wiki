@@ -20,7 +20,7 @@
 
 ## Sept 9: 2:00pm - 3:00pm (60 mins)
 ### Topics Discussed:
-* 
+* The whole group was in attendance
 * 
 * 
 
