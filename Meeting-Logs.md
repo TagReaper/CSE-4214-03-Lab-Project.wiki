@@ -18,7 +18,7 @@
 > * Moustapha: 2.4 & 2.5 & 4.2 & 4.3 & User Story Research
 > * Gunner: 3.2 & 3.3 & 3.4 & 5.X
 
-## Sept 9: 2:00pm - 3:02pm (62 mins)
+## Sept 9: 2:00pm - 3:45pm (105 mins)
 ### Topics Discussed:
 * The whole group was in attendance
 * Continuation of assignments from last meetings. 75% of assignments are complete.
