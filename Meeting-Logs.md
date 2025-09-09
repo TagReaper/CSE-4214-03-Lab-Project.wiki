@@ -21,8 +21,21 @@
 ## Sept 9: 2:00pm - 3:00pm (60 mins)
 ### Topics Discussed:
 * The whole group was in attendance
-* 
-* 
+* Continuation of assignments from last meetings. 75% of assignments are complete.
+* Security and safety risks
+* Order of high priority items to complete
+> * Login Page
+> * Sign Up Page
+> * Home Page
+> * Admin Control Page
+* Optional additions
+* Vercel and Cloud Function functionality
+* User Stories (1 Admin, 3 Buyer, 2 Seller)
+* Assignments:
+> * Lucas: 1.1 & 3.2 User Stories
+> * Moustapha: 2.2 Product Functions & 3.3 Graphic Diagram
+> * Gunner: 2.3 & 3.1
+> * Brenden: 2.1 & 2.2
 
 ## Date: time
 ### Topics Discussed:
