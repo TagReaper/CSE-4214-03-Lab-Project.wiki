@@ -32,9 +32,10 @@
 * Vercel and Cloud Function functionality
 * User Stories (1 Admin, 3 Buyer, 2 Seller)
 * Database organization and data recalling
+* SRS review and formatting
 * Assignments:
-> * Lucas: User Story 1.1 & User Story 3.2
-> * Moustapha: 2.2 Product Functions & 3.3 Graphic Diagram
+> * Lucas: Reformatting of System Features & User Story 1.1 & User Story 3.2
+> * Moustapha: Reformatting of System Features & 2.2 Product Functions & 3.3 Graphic Diagram
 > * Gunner: User Story 2.3 & User Story 3.1
 > * Brenden: User Story 2.1 & User Story 2.2
 
