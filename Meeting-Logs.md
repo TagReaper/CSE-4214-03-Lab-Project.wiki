@@ -35,9 +35,9 @@
 * SRS review and formatting
 * Assignments:
 > * Lucas: Reformatting of ALL System Features
-> * Moustapha: Templating of System Features & 2.2 Product Functions & 3.3 Graphic Diagram
-> * Gunner: User Story 2.3 & User Story 3.1
-> * Brenden: User Story 2.1 & User Story 2.2
+> * Moustapha: Templating of System Features & 2.2 Product Functions & 4.4 Graphic Diagram
+> * Gunner: Reformatting of all User Stories & Completing User Stories 1.1, 2.3, 3.1, 3.2 
+> * Brenden: Completing User Stories 2.1, 2.2, 2.4
 
 ## Date: time
 ### Topics Discussed:
