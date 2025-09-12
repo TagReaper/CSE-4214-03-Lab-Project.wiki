@@ -2,7 +2,7 @@
 
 ## Sept 5, 2025: 3:05pm - 4:15pm (70 mins)
 ### Topics Discussed:
-* Brenden did NOT attend this meeting
+* Brenden was unable to attend this meeting
 * Database Organization
 > * User
 > * Inventory
@@ -39,11 +39,16 @@
 > * Gunner: Reformatting of all User Stories & Completing User Stories 1.1, 2.3, 3.1, 3.2 
 > * Brenden: Completing User Stories 2.1, 2.2, 2.4
 
-## Date: time
+## Sept 12: 1:30pm - 2:00pm (30 mins)
 ### Topics Discussed:
-* 
-* 
-* 
+* Gunner was unable to attend the meeting
+* Creating the accounts for Vercel (Lucas) and Firebase (Moustapha)
+* Firebase UI and Authentication
+* Issue assignments:
+> * Lucas: #16 & #21
+> * Moustapha: #18
+> * Brenden: #23
+
 
 ## Date: time
 ### Topics Discussed:
