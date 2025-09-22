@@ -49,6 +49,22 @@
 > * Moustapha: #18
 > * Brenden: #23
 
+## Sept 19: 1:30pm - 2:00pm (30 mins)
+### Topics Discussed:
+* Brenden was unable to attend the meeting
+* Finished Next.js setup on group machines
+* Discussed diagram distribution
+* Diagram Assignments:
+> * Lucas: US 9 & 10 & Vercel Setup
+> * Moustapha: US 7 & 8 & Firebase Setup
+> * Gunner: US 1, 2, & 3
+> * Brenden: US 4, 5, & 6
+
+## Date: time
+### Topics Discussed:
+* 
+* 
+* 
 
 ## Date: time
 ### Topics Discussed:
