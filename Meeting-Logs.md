@@ -52,7 +52,7 @@
 ## Sept 19: 1:30pm - 2:00pm (30 mins)
 ### Topics Discussed:
 * Brenden was unable to attend the meeting
-* Finished Next.js setup on group machines
+* Finished Next.JS setup on group machines
 * Discussed diagram distribution
 * Diagram Assignments:
 > * Lucas: US 9 & 10 & Vercel Setup
@@ -60,11 +60,18 @@
 > * Gunner: US 1, 2, & 3
 > * Brenden: US 4, 5, & 6
 
-## Date: time
+## Sept 23: 2:15pm - 3:15pm (60 mins)
 ### Topics Discussed:
-* 
-* 
-* 
+* Gunner and Brenden were unable to attend the meeting
+* Discussed Firebase and Vercel compatibility
+* Discussed diagram completion
+* Added environment variables to Vercel
+* GitHub branches and Vercel deployments
+* Diagrams Complete:
+> * Lucas: 3/6 Complete
+> * Moustapha: 0/6 Complete
+> * Gunner: ?/9 Complete
+> * Brenden: ?/9 Complete
 
 ## Date: time
 ### Topics Discussed:
