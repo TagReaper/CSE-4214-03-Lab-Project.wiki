@@ -73,6 +73,21 @@
 > * Gunner: ?/9 Complete
 > * Brenden: ?/9 Complete
 
+## Sept 26: 11:00am - pm (mins)
+### Topics Discussed:
+* Whole group was in attendance
+* Addressed some issues with productivity
+* Create a new page and user story for orders
+* Diagrams Complete:
+> * Lucas: 6/6 Complete
+> * Moustapha: 3/6 Complete
+> * Gunner: 9/9 Complete 
+> * Brenden: 9/9 Complete (Reformatting required)
+* Sprint 2 Diagrams:
+> * UML Class Diagram
+> * High Level Architecture Diagram
+> * Component level design diagram
+
 ## Date: time
 ### Topics Discussed:
 * 
