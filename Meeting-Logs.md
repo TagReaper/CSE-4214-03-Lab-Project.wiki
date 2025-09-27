@@ -73,7 +73,7 @@
 > * Gunner: ?/9 Complete
 > * Brenden: ?/9 Complete
 
-## Sept 26: 11:00am - pm (mins)
+## Sept 26: 11:00am - 12:30pm (90 mins)
 ### Topics Discussed:
 * Whole group was in attendance
 * Addressed some issues with productivity
