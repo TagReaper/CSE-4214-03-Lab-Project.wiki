@@ -88,10 +88,38 @@
 > * High Level Architecture Diagram
 > * Component level design diagram
 
-## Date: time
+## Oct 3: 1:30pm - 2:00pm (30 mins)
 ### Topics Discussed:
-* 
-* 
-* 
+* Whole group was in attendance
+* Basic concepts for programming in HTML, Next.js, and using Tailwind CSS
 
+## Oct 10: 1:35pm - 2:15pm (30 mins)
+### Topics Discussed:
+* Whole group was in attendance
+* Making sure everyone is on the same page about production
+* Started programming basic pages
+
+## Oct 17: 1:30pm - 2:00pm (30 mins)
+### Topics Discussed:
+* Gunner did not attend
+* Cart, Admin, NavBar, and Search functionality discussed
+
+## Oct 24: 1:30pm - 2:45pm (30 mins)
+### Topics Discussed:
+* Whole group was in attendance
+* Sprint 3 Consolidation of Issue to each group member
+* Completing roles and basic functionality
+* Approved usage of a frontend framework (Shadcn)
+
+## Oct 31: 1:30pm - 2:00pm (30 mins)
+### Topics Discussed:
+* Gunner and Brenden were unable to attend the meeting
+* Final sprint 3 stretch and time consolidation
+
+## Nov 7: 1:30pm - 3:00pm (30 mins)
+### Topics Discussed:
+* Whole group was in attendance
+* Demo for THriftU
+* Discussed start of Sprint 4
+* Discussed Specifications Doc
 
