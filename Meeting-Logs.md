@@ -119,14 +119,15 @@
 ## Nov 7: 1:30pm - 3:00pm (90 mins)
 ### Topics Discussed:
 * Whole group was in attendance
-* Demo for THriftU
+* Demo for ThriftU
 * Discussed start of Sprint 4
 * Discussed Specifications Doc
 
 ## Nov 21: 1:00pm - 2:00pm (60 mins)
 ### Topics Discussed:
-* Brenden was not in attendence
+* Brenden was not in attendance
 * Must wait until end to do release summary
+* Booked time slot for Presentations
 * Assignments for Sprint 4:
 > * Lucas: Create Seller Item Modification, Modify SRS, Test Plan 1.1, 2.4
 > * Moustapha: Test Plan 2.2, 2.3, start testing process
