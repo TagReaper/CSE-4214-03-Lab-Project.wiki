@@ -123,3 +123,12 @@
 * Discussed start of Sprint 4
 * Discussed Specifications Doc
 
+## Nov 21: 1:00pm - 2:00pm (60 mins)
+### Topics Discussed:
+* Brenden was not in attendence
+* Must wait until end to do release summary
+* Assignments for Sprint 4:
+> * Lucas: Create Seller Item Modification, Modify SRS, Test Plan 1.1, 2.4
+> * Moustapha: Test Plan 2.2, 2.3, start testing process
+> * Gunner: Test Plan 1.2, 1.3, 2.1
+> * Brenden: Test Plan 2.5
